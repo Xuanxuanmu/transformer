@@ -5,12 +5,10 @@ from typing import Optional
 import sys
 from pathlib import Path
 
-# 添加项目根目录到 Python 路径
 project_root = Path(__file__).parent.parent.parent
 if str(project_root) not in sys.path:
     sys.path.insert(0, str(project_root))
 
-# 导入已实现的模块（使用 importlib 避免 class 关键字冲突）
 import importlib.util
 import os
 
